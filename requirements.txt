@@ -1,0 +1,10 @@
+streamlit>=1.35
+fastapi>=0.111
+uvicorn>=0.30
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+joblib>=1.4
+plotly>=5.22
+yfinance>=0.2.40
+pandas-datareader>=0.10

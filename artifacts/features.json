@@ -1,0 +1,17 @@
+[
+  "chooser_bsm_price",
+  "bsm_x_highvol",
+  "bsm_x_bear",
+  "vix",
+  "ret_kurt_10",
+  "vol_20",
+  "close",
+  "open",
+  "vol_60",
+  "news_sent_ema7",
+  "rv_20",
+  "return",
+  "low",
+  "rf_daily",
+  "vol_5"
+]
